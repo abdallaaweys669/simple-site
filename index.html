@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maazin's Simple Site</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">Maazin<span>Site</span></a>
+      <nav class="nav">
+        <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Hello — I'm Maazin's Simple Site</h1>
+        <p>A lightweight, responsive single page template using modern HTML, CSS and a little JavaScript.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About this template</h2>
+        <p>This is a minimal, well-commented template you can reuse for small projects, demos, or prototypes. It includes a responsive header, simple navigation, feature cards, and a contact form (front-end only).</p>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Looks good on phones, tablets and desktop screens.</p>
+          </article>
+          <article class="card">
+            <h3>Accessible</h3>
+            <p>Keyboard-friendly menu and semantic markup.</p>
+          </article>
+          <article class="card">
+            <h3>Easy to Customize</h3>
+            <p>Clear structure for fast edits — change colors, content or layout.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Fill out the form and click Submit — this example validates on the client side only.</p>
+        <form id="contactForm" class="form">
+          <label>
+            <span>Name</span>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea id="message" name="message" rows="4" placeholder="Say hi..." required></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Submit</button>
+            <button type="reset" class="btn btn-ghost">Reset</button>
+          </div>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with ♥ — simple template • © <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
